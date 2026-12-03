@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"aml-format-update/1\",\"version\":\"0.3.0\",\"sha256\":\"02311f90d96ae96a6844e5b5ec1fa6ace09e2612b505d326aafb9d83b835f1c7\",\"size\":1023583,\"file\":\"aml-format.pkg\",\"publishedAt\":\"2026-11-29T10:59:24.980Z\"}",
-  "signature": "0a0QCV7NJo3SWq4tz5h/BQkcmmTss3F7Rbs7dsqit8+Db1pQmsuG/sSyBupQHNOMDn9JC3ZWnX02By0re5HyDA=="
+  "payload": "{\"format\":\"aml-format-update/1\",\"version\":\"0.4.0\",\"sha256\":\"6ba70982e0ef57ab342f8eec583995cdc2d3a368b7a1fb32af19cf314bd3f581\",\"size\":1278624,\"file\":\"aml-format.pkg\",\"publishedAt\":\"2026-12-03T09:04:06.164Z\"}",
+  "signature": "jjBhHRMLCDYkhDlZJyh7gWkQK6eCry57Obp4bvIvYpMb6RmLFpCtUBvV8phndVeJf2fh7LaZ9Z5djKU0PGZ3CQ=="
 }
